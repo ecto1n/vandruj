@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#140A1E" />
+    <title>Вандруй — Пакет юридических документов и писем</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #140a1e;
+        --bg-soft: #1f1130;
+        --card: rgba(34, 18, 52, 0.78);
+        --border: rgba(230, 220, 240, 0.16);
+        --text: #ffffff;
+        --muted: #cfc1df;
+        --red: #e0313f;
+        --green: #2fbf71;
+        --violet: #9b6bc0;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: 'Geologica', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        background:
+          radial-gradient(circle at 12% 10%, rgba(155, 107, 192, 0.3), transparent 44%),
+          radial-gradient(circle at 88% 85%, rgba(224, 49, 63, 0.22), transparent 46%),
+          var(--bg);
+        color: var(--text);
+        -webkit-font-smoothing: antialiased;
+        padding: 24px 16px 44px;
+      }
+      .wrap {
+        max-width: 780px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+      .hero {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 26px;
+        padding: 24px 22px;
+        backdrop-filter: blur(20px);
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 12px;
+        border-radius: 999px;
+        background: rgba(224, 49, 63, 0.18);
+        color: #ff9ca4;
+        font-size: 12px;
+        font-weight: 600;
+      }
+      h1 {
+        margin: 12px 0 6px;
+        font-size: clamp(24px, 5vw, 34px);
+        line-height: 1.12;
+      }
+      .sub {
+        margin: 0;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.5;
+      }
+      .actions {
+        margin-top: 16px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 11px 18px;
+        border-radius: 999px;
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: 700;
+        transition: transform 0.16s ease, opacity 0.16s ease;
+      }
+      .btn:active {
+        transform: scale(0.96);
+      }
+      .btn-primary {
+        background: var(--red);
+        color: #ffffff;
+      }
+      .btn-secondary {
+        background: rgba(255, 255, 255, 0.08);
+        color: #ffffff;
+        border: 1px solid var(--border);
+      }
+      .section-title {
+        font-size: 15px;
+        font-weight: 700;
+        color: #e6dcf0;
+        margin: 6px 4px -4px;
+      }
+      .list {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .doc-card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 15px 16px;
+        text-decoration: none;
+        color: var(--text);
+        transition: transform 0.16s ease, border-color 0.2s ease;
+      }
+      .doc-card:hover {
+        border-color: rgba(230, 220, 240, 0.36);
+        transform: translateY(-1px);
+      }
+      .doc-info {
+        min-width: 0;
+      }
+      .doc-tag {
+        font-size: 11px;
+        font-weight: 600;
+        color: #6ee7a5;
+        margin-bottom: 3px;
+      }
+      .doc-title {
+        font-size: 15px;
+        font-weight: 700;
+        line-height: 1.3;
+      }
+      .doc-desc {
+        font-size: 12.5px;
+        color: var(--muted);
+        margin-top: 3px;
+        line-height: 1.4;
+      }
+      .dl-pill {
+        flex-shrink: 0;
+        padding: 8px 13px;
+        border-radius: 999px;
+        background: rgba(47, 191, 113, 0.16);
+        color: #6ee7a5;
+        font-size: 12px;
+        font-weight: 700;
+      }
+      footer {
+        text-align: center;
+        font-size: 12px;
+        color: var(--muted);
+        margin-top: 8px;
+        line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <span class="badge">100 идей для Беларуси · Правовой пакет</span>
+        <h1>Документы проекта «Вандруй»</h1>
+        <p class="sub">
+          Типовые договоры, официальные письма в министерства Республики Беларусь и правовая справка о соответствии
+          законодательству и Государственным программам на 2026–2030 гг.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="../">Открыть приложение «Вандруй»</a>
+          <a class="btn btn-secondary" href="https://github.com/ecto1n/vandruj" target="_blank" rel="noopener">
+            Репозиторий на GitHub
+          </a>
+        </div>
+      </section>
+
+      <h2 class="section-title">Типовые договоры и правовая база</h2>
+      <section class="list">
+        <a class="doc-card" href="./01-dogovor-partner.docx" download>
+          <div class="doc-info">
+            <div class="doc-tag">Договор · СТБ 6.38-2016</div>
+            <div class="doc-title">01. Типовой договор о сотрудничестве с партнёром</div>
+            <div class="doc-desc">
+              Приём динамического QR-кода, 0% комиссии для госучреждений, бонус +10%, запрет обналичивания, Приложение № 1.
+            </div>
+          </div>
+          <span class="dl-pill">DOCX</span>
+        </a>
+
+        <a class="doc-card" href="./02-polzovatelskoe-soglashenie-pd.docx" download>
+          <div class="doc-info">
+            <div class="doc-tag">Оферта + Согласие ПД</div>
+            <div class="doc-title">02. Пользовательское соглашение и согласие на обработку ПД</div>
+            <div class="doc-desc">
+              Договор присоединения (ст. 398 ГК РБ) с разграничением возраста 16–23 и 14–15 лет по ст. 5 Закона № 99-З.
+            </div>
+          </div>
+          <span class="dl-pill">DOCX</span>
+        </a>
+
+        <a class="doc-card" href="./07-pravovaya-spravka-npa.docx" download>
+          <div class="doc-info">
+            <div class="doc-tag">Аналитическая справка</div>
+            <div class="doc-title">07. Правовая справка по НПА и Госпрограммам РБ (2026–2030)</div>
+            <div class="doc-desc">
+              Кодекс о культуре № 413-З, Законы № 129-З, № 65-З, № 99-З и Постановления Совмина № 797 и № 800.
+            </div>
+          </div>
+          <span class="dl-pill">DOCX</span>
+        </a>
+      </section>
+
+      <h2 class="section-title">Официальные письма в министерства Республики Беларусь</h2>
+      <section class="list">
+        <a class="doc-card" href="./03-pismo-minkultury.docx" download>
+          <div class="doc-info">
+            <div class="doc-tag">Министерство культуры РБ</div>
+            <div class="doc-title">03. Письмо в Министерство культуры Республики Беларусь</div>
+            <div class="doc-desc">Ст. 8 Кодекса о культуре, ГП «Культурное пространство» № 800, музеи, белорусский язык и живопись.</div>
+          </div>
+          <span class="dl-pill">DOCX</span>
+        </a>
+
+        <a class="doc-card" href="./04-pismo-minsporta-turizma.docx" download>
+          <div class="doc-info">
+            <div class="doc-tag">Минспорта и туризма · НАТ</div>
+            <div class="doc-title">04. Письмо в Министерство спорта и туризма Республики Беларусь</div>
+            <div class="doc-desc">Ст. 1, 8 Закона «О туризме» № 129-З, ГП «Туризм» № 797 (цель 4,5% ВВП к 2030 г.).</div>
+          </div>
+          <span class="dl-pill">DOCX</span>
+        </a>
+
+        <a class="doc-card" href="./05-pismo-minobrazovaniya.docx" download>
+          <div class="doc-info">
+            <div class="doc-tag">Министерство образования РБ</div>
+            <div class="doc-title">05. Письмо в Министерство образования Республики Беларусь</div>
+            <div class="doc-desc">Ст. 13 Закона № 65-З «Об основах государственной молодёжной политики», охват учащихся 14–23 лет.</div>
+          </div>
+          <span class="dl-pill">DOCX</span>
+        </a>
+
+        <a class="doc-card" href="./06-pismo-minfina.docx" download>
+          <div class="doc-info">
+            <div class="doc-tag">Министерство финансов РБ</div>
+            <div class="doc-title">06. Письмо в Министерство финансов Республики Беларусь</div>
+            <div class="doc-desc">Бюджет менее 0,03% ВВП, возврат остатков 1 января, мультипликатор ×1,3–1,5 и налоговый возврат 15–20%.</div>
+          </div>
+          <span class="dl-pill">DOCX</span>
+        </a>
+      </section>
+
+      <footer>
+        Автор проекта: Цыбуля Николай Вадимович, студент 3 курса юридического факультета<br />
+        УО «Брестский государственный университет имени А. С. Пушкина»
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "Вандруй — Адкрый сваю Беларусь",
+  "short_name": "Вандруй",
+  "description": "Вандроўны рахунак 100 BYN у год на падарожжы па Беларусі для навучэнцаў 14–23 гадоў",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0F17",
+  "theme_color": "#0B0F17",
+  "lang": "be"
+}
